@@ -4,3 +4,4 @@
 - 2023-02-13: document deployment steps
 - 2023-02-13: fix mint logic edge case
 - 2023-02-17: add batch mint support
+- 2023-02-19: tweak gas limits in config
