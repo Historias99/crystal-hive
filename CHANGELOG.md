@@ -7,3 +7,4 @@
 - 2023-02-19: tweak gas limits in config
 - 2023-02-19: wire up wallet connect
 - 2023-02-19: add tests for the allowlist
+- 2023-03-03: add batch mint support
