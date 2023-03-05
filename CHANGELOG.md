@@ -10,3 +10,4 @@
 - 2023-03-03: add batch mint support
 - 2023-03-03: tweak gas limits in config
 - 2023-03-05: update README with setup instructions
+- 2023-03-05: reduce contract size
