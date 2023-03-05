@@ -11,3 +11,4 @@
 - 2023-03-03: tweak gas limits in config
 - 2023-03-05: update README with setup instructions
 - 2023-03-05: reduce contract size
+- 2023-03-05: improve error handling in deploy script
